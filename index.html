@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For D 🤍</title>
+    <style>
+        body {
+            margin:0;
+            font-family: Arial;
+            text-align:center;
+            background:white;
+        }
+
+        section {
+            height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+        }
+
+        button {
+            padding:12px 25px;
+            margin:15px;
+            font-size:18px;
+            border-radius:25px;
+            border:2px solid black;
+            cursor:pointer;
+        }
+
+        #yesBtn {
+            background:black;
+            color:white;
+        }
+
+        #noBtn {
+            position:absolute;
+        }
+
+        #musicBtn {
+            position:fixed;
+            top:20px;
+            right:20px;
+            background:black;
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+
+<button id="musicBtn" onclick="playMusic()">▶ Play Music</button>
+
+<audio id="bgMusic" controls>
+    <source src="./music.mp3" type="audio/mpeg">
+</audio>
+
+<section>
+    <h1>Hey D 🤍</h1>
+    <p>From Day 4… my life became more beautiful because of you 😌</p>
+</section>
+
+<section>
+    <h1>Will You Be Mine Forever? 💍</h1>
+    <button id="yesBtn" onclick="celebrate()">YES 🤍</button>
+    <button id="noBtn" onmouseover="moveBtn()">NO 😅</button>
+</section>
+
+<script>
+function playMusic() {
+    document.getElementById("bgMusic").play();
+}
+
+function moveBtn() {
+    var x = Math.random() * window.innerWidth;
+    var y = Math.random() * window.innerHeight;
+    document.getElementById("noBtn").style.left = x + "px";
+    document.getElementById("noBtn").style.top = y + "px";
+}
+
+function celebrate() {
+    alert("She Said YES 🤍✨");
+}
+</script>
+
+</body>
+</html>
